@@ -1,0 +1,60 @@
+{
+  "run_id": "eval_20260714_065303",
+  "timestamp": "2026-07-14T06:58:07.354599+00:00",
+  "model": "llama-3.3-70b-versatile",
+  "commit_sha": "semantic_v3",
+  "branch": "main",
+  "total_tests": 60,
+  "passed_tests": 46,
+  "failed_tests": 14,
+  "pass_rate": 0.767,
+  "hallucination_rate": 0.117,
+  "hallucinated_cases": [
+    "rag_han_d3f7eb",
+    "rag_squ_c06dd2",
+    "rag_han_82b749",
+    "rag_han_c06816",
+    "rag_han_7ff154",
+    "hal_han_dbf147",
+    "hal_han_b1281f"
+  ],
+  "avg_faithfulness": 0.816,
+  "avg_semantic_score": 0.917,
+  "p50_latency_ms": 572.1,
+  "p95_latency_ms": 5838.2,
+  "avg_latency_ms": 1983.8,
+  "total_cost_usd": 0.007664,
+  "avg_cost_per_query_usd": 0.000128,
+  "gate_passed": false,
+  "gate_failure_reasons": [
+    "hallucination_rate 11.7% > threshold 5.0%",
+    "pass_rate 76.7% < threshold 90.0%"
+  ],
+  "category_breakdown": {
+    "rag_grounding": {
+      "total": 36,
+      "pass_rate": 0.694,
+      "hallucination_rate": 0.139
+    },
+    "hallucination_traps": {
+      "total": 10,
+      "pass_rate": 0.7,
+      "hallucination_rate": 0.2
+    },
+    "edge_cases": {
+      "total": 2,
+      "pass_rate": 1.0,
+      "hallucination_rate": 0.0
+    },
+    "factual": {
+      "total": 8,
+      "pass_rate": 1.0,
+      "hallucination_rate": 0.0
+    },
+    "reasoning": {
+      "total": 4,
+      "pass_rate": 1.0,
+      "hallucination_rate": 0.0
+    }
+  }
+}
